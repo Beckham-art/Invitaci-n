@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una invitación especial para Carol — una noche inolvidable entre amigos.">
+  <title>Para ti, Carol 🔥</title>
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- Floating Particles Background                -->
+  <!-- ============================================ -->
+  <div class="particles-container" id="particles" aria-hidden="true"></div>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Hero                                -->
+  <!-- ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Decorative Blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-emoji" aria-hidden="true">🔥</div>
+
+      <h1 class="hero-title fade-in">
+        Hola, <span class="highlight">Carol...</span><br>
+        Tengo algo que decirte
+      </h1>
+
+      <p class="hero-subtitle fade-in stagger-2">
+        Esta noche no es como cualquier otra... esta noche quiero que sea nuestra 🌙
+      </p>
+
+      <button class="hero-cta fade-in stagger-3" onclick="scrollToSection('desire')" aria-label="Descubre la invitación">
+        Descubre más
+        <span class="arrow" aria-hidden="true">↓</span>
+      </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Lo que provocas — Desire Cards      -->
+  <!-- ============================================ -->
+  <section class="qualities" id="desire">
+    <div class="section-header fade-in">
+      <span class="section-label">Lo que provocas en mí</span>
+      <h2 class="section-title">No puedo dejar de pensar en ti</h2>
+      <p class="section-subtitle">Cada vez que te veo, algo se enciende dentro de mí...</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Card 1: Tu Mirada -->
+      <article class="quality-card fade-in-scale stagger-1">
+        <div class="card-icon" aria-hidden="true">👀</div>
+        <h3 class="card-title">Tu Mirada</h3>
+        <p class="card-text">
+          Esos ojos tuyos tienen un poder que no puedo explicar, Carol. 
+          Cada vez que me miras, siento que el mundo se detiene y solo existimos tú y yo.
+        </p>
+      </article>
+
+      <!-- Card 2: Tu Cuerpo -->
+      <article class="quality-card fade-in-scale stagger-2">
+        <div class="card-icon" aria-hidden="true">🔥</div>
+        <h3 class="card-title">Tu Cuerpo</h3>
+        <p class="card-text">
+          Eres una mujer increíblemente atractiva. Cada curva tuya 
+          es una obra de arte que despierta en mí un deseo que no puedo ocultar.
+        </p>
+      </article>
+
+      <!-- Card 3: Tu Energía -->
+      <article class="quality-card fade-in-scale stagger-3">
+        <div class="card-icon" aria-hidden="true">✨</div>
+        <h3 class="card-title">Tu Energía</h3>
+        <p class="card-text">
+          Hay algo en tu forma de ser que me atrae como un imán. 
+          Tu risa, tu voz, la manera en que te mueves... todo en ti me vuelve loco.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Gallery - Fotos de Carol            -->
+  <!-- ============================================ -->
+  <section class="gallery" id="gallery">
+    <div class="section-header fade-in">
+      <span class="section-label">Así de hermosa eres</span>
+      <h2 class="section-title">Me tienes hipnotizado</h2>
+      <p class="section-subtitle">Cada foto tuya es una tentación que no puedo resistir 🖤</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Photo 1 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-1" onclick="openLightbox(this)">
+        <img src="images/carol1.png" alt="Carol, hermosa con esa sonrisa irresistible" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Esa sonrisa me derrite 🔥</span>
+        </div>
+      </div>
+
+      <!-- Photo 2 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-2" onclick="openLightbox(this)">
+        <img src="images/carol2.png" alt="Carol, radiante y sensual" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Simplemente irresistible 💋</span>
+        </div>
+      </div>
+
+      <!-- Photo 3 - Carol -->
+      <div class="gallery-item fade-in-scale stagger-3" onclick="openLightbox(this)">
+        <img src="images/carol3.png" alt="Carol, elegante y provocadora" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Pura tentación 🖤</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: The Invitation                      -->
+  <!-- ============================================ -->
+  <section class="invitation" id="invitation">
+    <div class="invitation-glow" aria-hidden="true"></div>
+    
+    <div class="invitation-content fade-in">
+      <div class="invitation-icon" aria-hidden="true">💋</div>
+      
+      <h2 class="invitation-title">La Invitación</h2>
+      
+      <p class="invitation-text">
+        Carol, quiero ser honesto contigo...
+        <br><br>
+        Somos amigos y eso siempre lo voy a <span class="emphasis">respetar</span>,
+        pero no puedo negar que me atraes de una manera que va más allá de la amistad.
+        <br><br>
+        Quiero invitarte a vivir un momento <span class="emphasis">íntimo</span> conmigo.
+        Sin presiones, sin compromisos, solo dos personas que se gustan 
+        disfrutando de la química que hay entre nosotros.
+        <br><br>
+        Quiero sentirte cerca, explorar cada rincón de tu piel,
+        hacerte disfrutar como te mereces...
+        <br><br>
+        Y cuando todo termine, seguiremos siendo los mismos amigos de siempre,
+        pero con un <span class="emphasis">lindo recuerdo</span> que solo será nuestro. 🌙
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Promise / Respect                   -->
+  <!-- ============================================ -->
+  <section class="message" id="message">
+    <!-- Floating decorative elements -->
+    <span class="floating-heart" style="left: 5%; top: 20%; animation-duration: 6s; font-size: 1.2rem;" aria-hidden="true">🔥</span>
+    <span class="floating-heart" style="left: 15%; top: 60%; animation-duration: 8s; animation-delay: 1s; font-size: 1rem;" aria-hidden="true">🌙</span>
+    <span class="floating-heart" style="left: 80%; top: 30%; animation-duration: 7s; animation-delay: 2s; font-size: 1.4rem;" aria-hidden="true">💋</span>
+    <span class="floating-heart" style="left: 90%; top: 70%; animation-duration: 9s; animation-delay: 0.5s; font-size: 1.1rem;" aria-hidden="true">✨</span>
+    <span class="floating-heart" style="left: 50%; top: 80%; animation-duration: 7.5s; animation-delay: 3s; font-size: 1.3rem;" aria-hidden="true">🖤</span>
+    <span class="floating-heart" style="left: 35%; top: 15%; animation-duration: 6.5s; animation-delay: 1.5s; font-size: 0.9rem;" aria-hidden="true">🔥</span>
+
+    <div class="message-content fade-in">
+      <div class="message-icon" aria-hidden="true">🖤</div>
+
+      <p class="message-text">
+        Quiero que sepas que pase lo que pase,
+        siempre te voy a <span class="emphasis">respetar</span>.
+        <br><br>
+        Nuestra amistad es sagrada para mí, <span class="emphasis">Carol</span>.
+        Esto es solo una invitación a disfrutar un lindo momento juntos,
+        sin que nada cambie entre nosotros.
+        <br><br>
+        Solo di que sí... y déjame hacerte vivir una noche que no vas a olvidar. 🔥
+      </p>
+
+      <p class="message-signature">
+        — Con deseo y respeto, siempre tuyo 🌙
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Response Buttons                    -->
+  <!-- ============================================ -->
+  <section class="response-section" id="response">
+    <div class="response-content fade-in">
+      <h2 class="response-title">¿Qué dices, Carol?</h2>
+      <p class="response-subtitle">La decisión es tuya... y la voy a respetar siempre 💋</p>
+      
+      <div class="response-buttons">
+        <button class="response-btn btn-yes" id="btn-yes" onclick="handleResponse('yes')">
+          <span class="btn-emoji">🔥</span>
+          Acepto la invitación
+        </button>
+        <button class="response-btn btn-think" id="btn-think" onclick="handleResponse('think')">
+          <span class="btn-emoji">🤔</span>
+          Déjame pensarlo
+        </button>
+      </div>
+
+      <!-- Response Messages (hidden by default) -->
+      <div class="response-message" id="response-yes" style="display: none;">
+        <div class="response-emoji">🔥💋🔥</div>
+        <p>¡Me haces el hombre más feliz! Prepárate Carol, porque esta noche va a ser <strong>inolvidable</strong>... Te prometo que la vamos a pasar increíble. 🌙</p>
+      </div>
+      
+      <div class="response-message" id="response-think" style="display: none;">
+        <div class="response-emoji">😏🌙</div>
+        <p>Tómate tu tiempo, hermosa. Aquí estaré esperándote... y mientras tanto, no dejaré de pensar en ti, <strong>Carol</strong>. 💋</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                       -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <p class="footer-text">
+      Hecho con mucho <span class="footer-heart" aria-hidden="true">🔥</span> deseo para la mujer más sexy del mundo
+    </p>
+    <p class="footer-sub">2025 · Una invitación especial para Carol</p>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- Lightbox Modal                               -->
+  <!-- ============================================ -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()" role="dialog" aria-label="Visor de imagen">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar visor">✕</button>
+    <img id="lightbox-img" src="" alt="Imagen ampliada de Carol">
+  </div>
+
+  <!-- ============================================ -->
+  <!-- JavaScript                                   -->
+  <!-- ============================================ -->
+  <script>
+    // ---- Intersection Observer for Fade-in Animations ----
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -80px 0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      // Observe all animated elements
+      const animatedElements = document.querySelectorAll(
+        '.fade-in, .fade-in-left, .fade-in-right, .fade-in-scale'
+      );
+      animatedElements.forEach(el => observer.observe(el));
+
+      // ---- Generate Floating Particles ----
+      createParticles();
+    });
+
+    // ---- Smooth Scroll to Section ----
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ---- Lightbox Functions ----
+    function openLightbox(element) {
+      const img = element.querySelector('img');
+      if (!img) return;
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Close lightbox with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // ---- Response Handler ----
+    function handleResponse(type) {
+      // Hide buttons
+      document.querySelector('.response-buttons').style.display = 'none';
+      
+      // Show appropriate message
+      const messageEl = document.getElementById(`response-${type}`);
+      messageEl.style.display = 'block';
+      messageEl.classList.add('response-animate');
+      
+      // Add celebration particles for "yes"
+      if (type === 'yes') {
+        createCelebration();
+      }
+    }
+
+    function createCelebration() {
+      const emojis = ['🔥', '💋', '✨', '🖤', '💫', '🌙'];
+      const container = document.getElementById('response');
+      
+      for (let i = 0; i < 30; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('celebration-particle');
+        particle.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.animationDelay = Math.random() * 2 + 's';
+        particle.style.animationDuration = (Math.random() * 2 + 2) + 's';
+        container.appendChild(particle);
+        
+        // Clean up after animation
+        setTimeout(() => particle.remove(), 4000);
+      }
+    }
+
+    // ---- Floating Particles Generator ----
+    function createParticles() {
+      const container = document.getElementById('particles');
+      const colors = [
+        'hsla(0, 70%, 50%, 0.15)',
+        'hsla(350, 65%, 45%, 0.12)',
+        'hsla(30, 80%, 55%, 0.1)',
+        'hsla(45, 85%, 60%, 0.08)',
+        'hsla(0, 0%, 100%, 0.06)',
+        'hsla(15, 90%, 50%, 0.1)'
+      ];
+
+      for (let i = 0; i < 25; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+
+        const size = Math.random() * 10 + 3;
+        const left = Math.random() * 100;
+        const duration = Math.random() * 18 + 12;
+        const delay = Math.random() * 12;
+        const color = colors[Math.floor(Math.random() * colors.length)];
+
+        particle.style.cssText = `
+          width: ${size}px;
+          height: ${size}px;
+          left: ${left}%;
+          background: ${color};
+          animation-duration: ${duration}s;
+          animation-delay: -${delay}s;
+        `;
+
+        container.appendChild(particle);
+      }
+    }
+
+    // ---- Parallax-like effect on Hero blobs ----
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const hero = document.querySelector('.hero');
+
+      if (scrollY < window.innerHeight) {
+        const blobs = hero.querySelectorAll('.blob');
+        blobs.forEach((blob, index) => {
+          const speed = (index + 1) * 0.05;
+          blob.style.transform = `translateY(${scrollY * speed}px)`;
+        });
+      }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
